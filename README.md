@@ -18,6 +18,12 @@ The old page said, “Software shouldn't be flat.” He wanted to see a program 
 
 He liked leaving a trail someone else could follow: the reason a curve changed, the test that caught a mistake, or the screenshot that showed the difference when the numbers didn’t tell the whole story. For a long time, most of that work stayed off GitHub. Then one small experiment gave him something he wanted people to try.
 
+## Two hands, ten fingers
+
+Tejas kept a webcam photo from the days when he had more ideas than two hands could keep up with. Looking back after a few hours of building together, he recognized something in that old photo: his younger self would have taken longer, but he already knew what he wanted to make.
+
+[Read the story and see both portraits](https://github.com/tejas-adg/tejas-adg/wiki#two-hands-ten-fingers).
+
 ## Where the signal led: Afterglow
 
 **[Afterglow](https://github.com/tejas-adg/Afterglow)** began with a question: *what should bass look like?* It became an open-source C++ visualizer for Windows system audio. Forty-eight gold wedges read different parts of the spectrum, while a pink ring flexes on the low notes. The first wedge happened to land at **48 Hz**. Nobody planned that.
