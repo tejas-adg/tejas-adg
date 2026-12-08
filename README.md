@@ -1,4 +1,4 @@
-![Vice City-inspired banner for Tejas Adagoor Manjunatha: firmware, sound, and motion](assets/profile/vice-city.svg)
+![Tejas A. M. in Newsreader beside his engraved emblem, with a gold-and-pink border](assets/profile/vice-city-emblem.svg)
 
 # Tejas Adagoor Manjunatha
 
