@@ -1,4 +1,4 @@
-![Tejas A. M. in Newsreader beside his engraved emblem, with a gold-and-pink border](assets/profile/vice-city-emblem.svg)
+![Tejas A. M. in Newsreader Italic beside his engraved emblem, with a gold-and-pink border](assets/profile/vice-city-emblem-italic.svg)
 
 # Tejas Adagoor Manjunatha
 
