@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 320" role="img" aria-labelledby="title desc">
+<title id="title">Tejas Adagoor Manjunatha</title>
+<desc id="desc">Embedded systems, sound, and motion. Warm gold lettering on a plum night sky with a pink signal tracing the horizon.</desc>
+<defs>
+  <linearGradient id="night" x2="1" y2="1">
+    <stop stop-color="#1a1028"/><stop offset=".72" stop-color="#29153b"/><stop offset="1" stop-color="#3c204e"/>
+  </linearGradient>
+  <linearGradient id="line"><stop stop-color="#ff93cc"/><stop offset="1" stop-color="#ffdf96"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#ff93cc" stop-opacity=".28"/><stop offset="1" stop-color="#ff93cc" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1040" height="320" rx="28" fill="url(#night)"/>
+<circle cx="845" cy="166" r="156" fill="url(#sun)"/>
+<g fill="none" stroke="#cfb8ef" opacity=".28">
+  <circle cx="845" cy="163" r="91"/><circle cx="845" cy="163" r="116" stroke-dasharray="3 9"/>
+  <path d="M840 50h10m-5-5v10m-5 222h10m-5-5v10M727 158v10m236-10v10"/>
+</g>
+<path d="M716 164h60l13 15 15-33 13 18h13l16-59 18 111 17-72 15 20h65" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="961" cy="164" r="5" fill="#ffdf96"/>
+<text x="55" y="83" fill="#ff93cc" font-family="monospace" font-size="20" letter-spacing="4">FIRMWARE / SOUND / MOTION</text>
+<g fill="#ffdf96" font-family="Georgia,serif" font-size="54"><text x="51" y="153">Tejas Adagoor</text><text x="51" y="214">Manjunatha</text></g>
+<path d="M55 232h238" stroke="#ff93cc" stroke-width="2"/>
+<text x="55" y="275" fill="#cfb8ef" font-family="sans-serif" font-size="23">From the circuit board to the screen.</text>
+</svg>

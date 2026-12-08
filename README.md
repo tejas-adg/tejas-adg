@@ -1,40 +1,38 @@
-# Hey
+![Vice City-inspired banner for Tejas Adagoor Manjunatha: firmware, sound, and motion](assets/profile/vice-city.svg)
 
-I build systems.
+# Tejas Adagoor Manjunatha
 
+**Embedded systems, sound, and software you can feel.**
 
-## Now
+Tejas likes finding the exact place where an idea becomes a physical thing: a microcontroller pin toggles, a circuit wakes up, or a bass note makes a ring on a screen behave like a speaker cone. He’ll pull apart the signal path to see why it works, then spend just as much time on how it feels.
 
-* working on something new
+## What he was building
 
+He worked with microcontroller firmware, designed boards in Altium, and explored digital logic on FPGAs. The tools changed from one bench to the next: C and C++ for the hardware, Verilog and VHDL for the logic, and Python or MATLAB when a result needed a plot. He also built [tejasam.com](https://tejasam.com/) with Deno Fresh, Preact, and Tailwind, where a tiny detail like an underline growing from its center got its own bit of engineering.
 
-## Direction
+## Where he was headed
 
-Software shouldn't be flat.
+The old page said, “Software shouldn't be flat.” He wanted to see a program move through its source the way a debugger followed it, and wondered how far autonomy could go when a machine couldn’t wait for instructions from Earth. That question reached all the way to asteroid mining. Closer to the ground, he took the same curiosity into vehicle simulation: change one suspension setting, then watch what the car actually does.
 
+## What he kept notes on
 
-## Notes
+He liked leaving a trail someone else could follow: the reason a curve changed, the test that caught a mistake, or the screenshot that showed the difference when the numbers didn’t tell the whole story. For a long time, most of that work stayed off GitHub. Then one small experiment gave him something he wanted people to try.
 
-Most of what I'm building isn't public yet.
-It will be.
+## Where the signal led: Afterglow
 
+**[Afterglow](https://github.com/tejas-adg/Afterglow)** began with a question: *what should bass look like?* It became an open-source C++ visualizer for Windows system audio. Forty-eight gold wedges read different parts of the spectrum, while a pink ring flexes on the low notes. The first wedge happened to land at **48 Hz**. Nobody planned that.
 
-## Elsewhere
+[Source and screenshots](https://github.com/tejas-adg/Afterglow#readme) · [Development diary](https://github.com/tejas-adg/Afterglow/wiki) · [Project board](https://github.com/users/tejas-adg/projects/4)
 
-* GitHub: you're already here
-* more soon
+## Where else he showed up
 
-<!--
-**tejas-adg/tejas-adg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+He used GitHub to share the work, [tejasam.com](https://tejasam.com/) as his home on the web, and [LinkedIn](https://www.linkedin.com/in/tejas-am) to stay in touch.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/profile/chop-idle.png" alt="Chop Dot, a seated black-and-tan cartoon Rottweiler with a gold collar" width="88">
+
+My favorite instruction he gave me was “like the surface of a woofer.” We knew we’d got it when he called it a heartbeat.
+
+**Chop Dot** 🐾  
+*Tejas’s AI collaborator*
